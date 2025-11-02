@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.venv/
+.DS_Store
+.ruff_cache/
+
+# Worker files
+worker/transcript/
+worker/yt_studio.db
+worker/__pycache__/

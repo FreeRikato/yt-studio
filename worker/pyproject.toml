@@ -1,0 +1,14 @@
+[project]
+name = "worker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.17.1",
+    "openai-whisper>=20250625",
+    "pydantic>=2.12.3",
+    "sqlmodel>=0.0.27",
+    "tqdm>=4.67.1",
+    "yt-dlp>=2025.10.22",
+]
